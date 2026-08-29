@@ -34,6 +34,10 @@ function Navbar({ className }: { className?: string }) {
         <MenuItem setActive={setActive} active={active } item="Contact us">
         </MenuItem>
         </Link>
+        <Link href={"/enrollment"}>
+        <MenuItem setActive={setActive} active={active } item="Enroll Now">
+        </MenuItem>
+        </Link>
        </Menu>
     </div>
   )
